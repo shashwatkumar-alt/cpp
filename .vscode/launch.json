@@ -12,7 +12,9 @@
       "externalConsole": false,
       "MIMode": "gdb",
       "miDebuggerPath": "C:\\Strawberry\\c\\bin\\gdb.exe",
-      "preLaunchTask": "C/C++: g++.exe build active file"
+      "preLaunchTask": "C/C++: g++.exe build active file",
+      "internalConsoleOptions": "neverOpen",
+      "logging": { "moduleLoad": false }
     }
   ]
 }
